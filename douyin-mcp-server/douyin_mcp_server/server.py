@@ -297,14 +297,14 @@ def parse_douyin_video_info(share_link: str) -> str:
         }, ensure_ascii=False, indent=2)
 
 
-@mcp.resource("douyin://video/{video_id}")
+@mcp.tool()
 def get_video_info(video_id: str) -> str:
     """
     获取指定视频ID的详细信息
-    
+
     参数:
     - video_id: 抖音视频ID
-    
+
     返回:
     - 视频详细信息
     """
